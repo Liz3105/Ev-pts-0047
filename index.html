@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Evaluación PTS P-PR-STN-DCH-N°0047</title>
+<style>
+  :root { --navy:#1F3B4D; --violet:#2F86B8; --gray:#6B7280; --lgray:#F1F6F9; --bord:#CFDDE6; --red:#A8322D; --lred:#F7ECEB; --green:#3F7A57; --lgreen:#EDF4EF; --amber:#B7791F; --lamber:#FAF4E6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color: var(--navy); background: var(--lgray); font-size: 16px; line-height: 1.4; }
+  header { background:#fff; border-bottom: 3px solid var(--violet); padding: 12px 16px; display:flex; align-items:center; gap:12px; position:sticky; top:0; z-index:5; }
+  .logo { font-weight:bold; color: var(--violet); font-size: 22px; letter-spacing: .5px; border-right: 1px solid var(--bord); padding-right: 10px; }
+  .logo small { display:block; font-size: 10px; color: var(--gray); letter-spacing: 0; font-weight: normal; }
+  .ttl { font-size: 13px; font-weight: bold; }
+  .ttl span { display:block; font-weight: normal; color: var(--gray); font-size: 12px; }
+  main { max-width: 640px; margin: 0 auto; padding: 16px; }
+  .card { background:#fff; border:1px solid var(--bord); border-radius: 10px; padding: 16px; margin-bottom: 14px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  h2 { font-size: 16px; margin: 0 0 10px; color: var(--violet); }
+  .steps { display:flex; gap:4px; margin-bottom: 14px; }
+  .steps div { flex:1; height:6px; border-radius:3px; background: var(--bord); }
+  .steps div.on { background: var(--navy); }
+  .steps div.cur { background: var(--violet); }
+  label { display:block; font-weight:bold; font-size: 14px; margin: 12px 0 4px; }
+  input[type=text], select, textarea { width:100%; padding: 11px 12px; font-size: 16px; border:1px solid var(--bord); border-radius: 8px; background:#fff; color: var(--navy); font-family: inherit; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--violet); border-color: transparent; }
+  .err { color: var(--red); font-size: 13px; margin-top: 4px; display:none; }
+  .chk { display:flex; gap:10px; align-items:flex-start; background: var(--lgray); padding: 12px; border-radius: 8px; margin-top: 12px; font-size: 15px; }
+  .chk input { width: 22px; height: 22px; flex: none; margin-top: 1px; accent-color: var(--violet); }
+  button { width:100%; padding: 14px; font-size: 16px; font-weight: bold; border: none; border-radius: 8px; background: var(--navy); color:#fff; margin-top: 16px; cursor:pointer; }
+  button.sec { background:#fff; color: var(--navy); border: 1px solid var(--navy); }
+  button.ok { background: var(--green); }
+  button.no { background: var(--red); }
+  button:disabled { opacity: .4; }
+  .q { border-top: 1px solid var(--bord); padding: 14px 0 6px; }
+  .q:first-child { border-top: none; padding-top: 0; }
+  .q p { margin: 0 0 8px; font-weight: bold; }
+  .q p b { color: var(--violet); }
+  .opt { display:flex; gap:10px; align-items:flex-start; padding: 10px; border:1px solid var(--bord); border-radius: 8px; margin-bottom: 6px; font-size: 15px; }
+  .opt input { width: 20px; height: 20px; flex:none; accent-color: var(--violet); }
+  .opt.sel { border-color: var(--violet); background: #E4F0F7; }
+  .score { text-align:center; padding: 18px; border-radius: 10px; margin-bottom: 12px; }
+  .score .n { font-size: 42px; font-weight: bold; }
+  .pass { background: var(--lgreen); color: var(--green); }
+  .fail { background: var(--lred); color: var(--red); }
+  .note { background: var(--lamber); border-left: 4px solid var(--amber); padding: 10px 12px; border-radius: 6px; font-size: 14px; margin-top: 12px; }
+  .info { font-size: 14px; color: var(--gray); }
+  canvas.sig { width:100%; height: 190px; border: 2px dashed var(--bord); border-radius: 8px; background:#fff; touch-action: none; display:block; }
+  .row { display:flex; gap:8px; }
+  .row button { margin-top: 8px; }
+  table.sum { width:100%; border-collapse: collapse; font-size: 14px; }
+  table.sum td { padding: 6px 4px; border-bottom: 1px solid var(--bord); vertical-align: top; }
+  table.sum td:first-child { color: var(--gray); width: 40%; }
+  .wrong { font-size: 13px; color: var(--red); margin: 4px 0; }
+  .hide { display:none !important; }
+  .handoff { text-align:center; padding: 26px 16px; }
+  .handoff .ic { font-size: 44px; }
+  footer { text-align:center; font-size: 11px; color: var(--gray); padding: 10px 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">STN<small>grupo saesa</small></div>
+  <div class="ttl">Difusión y evaluación PTS<span>P-PR-STN-DCH-N°0047 · Lavado de aislación SE 100/220 kV</span></div>
+</header>
+<main>
+  <div class="steps" id="steps"><div></div><div></div><div></div><div></div><div></div></div>
+
+  <!-- 1. Datos -->
+  <section id="s1" class="card">
+    <h1>Datos del trabajador</h1>
+    <p class="info">Complete sus datos, responda la evaluación y firme. Al final el Supervisor eléctrico valida y firma, y se descarga el PDF.</p>
+    <label for="nombre">Nombre completo</label><input type="text" id="nombre" autocomplete="name">
+    <label for="rut">RUT</label><input type="text" id="rut" placeholder="12.345.678-9" inputmode="text">
+    <div class="err" id="rutErr">RUT no válido. Revise número y dígito verificador.</div>
+    <label for="cargo">Cargo</label>
+    <select id="cargo"><option value="">Seleccione…</option><option>Técnico liniero</option><option>Operador unidad de lavado</option><option>Ayudante</option><option>Supervisor eléctrico</option><option>Otro</option></select>
+    <input type="text" id="cargoOtro" class="hide" placeholder="Indique cargo" style="margin-top:8px">
+    <label for="empresa">Empresa</label><input type="text" id="empresa" value="STN">
+    <label for="relator">Relator de la difusión</label><input type="text" id="relator">
+    <label for="lugar">Lugar</label>
+    <select id="lugar"><option>Sala de Capacitación STN</option><option>Terreno</option><option>Otro</option></select>
+    <label class="chk"><input type="checkbox" id="decl"> <span>Declaro haber recibido y comprendido la difusión del PTS P-PR-STN-DCH-N°0047 y me comprometo a cumplirlo.</span></label>
+    <button id="b1" disabled>Comenzar evaluación</button>
+    <p class="note">Esta página <b>no envía ni guarda datos en internet</b>. El PDF se genera y queda solo en este celular.</p>
+  </section>
+
+  <!-- 2. Evaluación -->
+  <section id="s2" class="card hide">
+    <h1>Evaluación</h1>
+    <p class="info">Marque una alternativa por pregunta. Nota mínima de aprobación: <b>80 % (8 de 10)</b>.</p>
+    <div id="quiz"></div>
+    <button id="b2" disabled>Enviar respuestas</button>
+  </section>
+
+  <!-- 3. Resultado + firma trabajador -->
+  <section id="s3" class="card hide">
+    <div id="scoreBox" class="score"><div class="n" id="scoreN"></div><div id="scoreT"></div></div>
+    <div id="wrongList"></div>
+    <div id="failBox" class="hide">
+      <p class="note">No alcanzó la nota mínima. Revise con el relator los contenidos de las preguntas falladas y repita la evaluación.</p>
+      <button id="bRetry">Repetir evaluación</button>
+    </div>
+    <div id="signW" class="hide">
+      <h2>Firma del trabajador</h2>
+      <p class="info">Firme con el dedo dentro del recuadro.</p>
+      <canvas class="sig" id="cW"></canvas>
+      <div class="row"><button class="sec" id="clrW">Borrar firma</button></div>
+      <button id="b3" disabled>Firmar y entregar al Supervisor</button>
+    </div>
+  </section>
+
+  <!-- 4. Entrega -->
+  <section id="s4" class="card hide handoff">
+    <div class="ic">🤝</div>
+    <h1>Entregue el celular al Supervisor eléctrico</h1>
+    <p class="info">El Supervisor revisará su evaluación, validará su asistencia y firmará.</p>
+    <button id="b4">Soy el Supervisor eléctrico</button>
+  </section>
+
+  <!-- 5. Supervisor -->
+  <section id="s5" class="card hide">
+    <h1>Validación del Supervisor</h1>
+    <table class="sum" id="sum"></table>
+    <label for="supNombre">Nombre del Supervisor eléctrico</label><input type="text" id="supNombre">
+    <label for="supRut">RUT del Supervisor</label><input type="text" id="supRut">
+    <div class="err" id="supRutErr">RUT no válido.</div>
+    <label class="chk"><input type="checkbox" id="supChk"> <span>Verifiqué la identidad del trabajador, que participó en la difusión y que la evaluación fue respondida por él.</span></label>
+    <label for="supObs">Observaciones (opcional)</label><textarea id="supObs" rows="2"></textarea>
+    <h2 style="margin-top:16px">Firma del Supervisor</h2>
+    <canvas class="sig" id="cS"></canvas>
+    <div class="row"><button class="sec" id="clrS">Borrar firma</button></div>
+    <div class="row">
+      <button class="no" id="bRej" disabled>Rechazar</button>
+      <button class="ok" id="bApr" disabled>Aprobar y firmar</button>
+    </div>
+  </section>
+
+  <!-- 6. PDF -->
+  <section id="s6" class="card hide">
+    <div id="finBox" class="score"><div class="n" id="finN"></div><div id="finT"></div></div>
+    <p class="info" style="text-align:center">Código de verificación: <b id="finCode"></b></p>
+    <button id="bDl">Descargar PDF</button>
+    <button class="sec" id="bSh">Compartir PDF (correo / WhatsApp)</button>
+    <p class="note">Envíe el PDF al Asesor en Prevención de Riesgos STN para su archivo. Al cerrar esta página los datos se borran.</p>
+    <button class="sec" id="bNew">Nueva evaluación (otro trabajador)</button>
+  </section>
+</main>
+<footer>STN · Codelco División Chuquicamata · Uso interno</footer>
+
+<script>
+'use strict';
+const PTS = { code: 'P-PR-STN-DCH-N°0047', title: 'Lavado de aislación con pitón manual en subestación energizada 100 y 220 kV', min: 8 };
+const QS = [
+  ['¿Cuál es la conductividad máxima del agua para realizar el lavado de aislación?', ['500 µS/cm.', '1.000 µS/cm.', '125 µS/cm.', 'No es necesario medirla.']],
+  ['¿Cuándo se debe medir la conductividad del agua?', ['Solo una vez a la semana.', 'Al inicio de la jornada, antes de cada recarga del estanque y al reanudar tras una suspensión.', 'Solo al término del lavado.', 'Cuando lo solicite el dueño de área.']],
+  ['¿Qué deben hacer los técnicos linieros si se produce un contorneo (flashover) durante el lavado?', ['Mantener el chorro hasta extinguir el arco eléctrico.', 'Cortar el chorro y alejarse corriendo.', 'Bajar la presión de la unidad de lavado.', 'Soltar la pistola de lavado.']],
+  ['Durante un flashover, el personal que no está sobre plancha equipotencial debe:', ['Correr hacia la salida de la subestación.', 'Acercarse al equipo para ayudar.', 'Quedarse en su posición con los pies juntos.', 'Tocar la estructura más cercana.']],
+  ['¿Con qué velocidad de viento a nivel de piso se debe detener el lavado?', ['Sobre 10 km/h.', 'Sobre 40 km/h.', 'El viento no se considera.', 'Sobre 25 km/h.']],
+  ['¿Entre qué presiones debe estar calibrada la unidad de lavado?', ['Entre 100 y 200 psi.', 'Entre 300 y 500 psi.', 'Entre 800 y 1.000 psi.', 'No tiene rango definido.']],
+  ['Si las conexiones a tierra de un equipo están en mal estado o no existen, ¿qué se debe hacer?', ['Avisar al Supervisor eléctrico y no lavar el equipo.', 'Lavar con menor presión.', 'Lavar solo la parte superior.', 'Continuar y registrarlo al final del turno.']],
+  ['¿Desde qué altura es obligatorio el uso del sistema personal de detención de caídas (SPDC)?', ['1,0 m.', '1,8 m.', '3,0 m.', 'Solo sobre 5 m.']],
+  ['¿Cuál es el medio de comunicación entre el Supervisor eléctrico y los técnicos linieros durante el lavado?', ['Señas con las manos.', 'Teléfono celular personal.', 'Radio de frecuencia.', 'Gritos desde el camión.']],
+  ['Ante una emergencia en División Chuquicamata, ¿a qué número se debe llamar primero?', ['Al celular del Supervisor.', 'Al 133.', 'Al 55 2327 327.', 'A la oficina de STN.']]];
+const KEY = ['1f962e46119eeb2c','a66a10bc1433c8be','1132b74701614168','b68ff8a21a770a08','76cbff8d225ca5db','b94630fac16288a3','5a1077cff56da24b','73f0d069299843d7','11f57b43b7ba31f0','e49a4989159be1d9'];
+
+const $ = id => document.getElementById(id);
+const S = { answers: [], order: [], score: 0, ok: [], tW: null, tS: null, decision: '', pdf: null, code: '', attempts: 0 };
+
+async function sha(t) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+function now() { const d = new Date(), p = n => String(n).padStart(2, '0'); return `${p(d.getDate())}-${p(d.getMonth() + 1)}-${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`; }
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+// ---------- RUT ----------
+function cleanRut(r) { return r.replace(/[^0-9kK]/g, '').toUpperCase(); }
+function rutOk(r) { r = cleanRut(r); if (r.length < 2) return false; const b = r.slice(0, -1), dv = r.slice(-1); let s = 0, m = 2; for (let i = b.length - 1; i >= 0; i--) { s += +b[i] * m; m = m === 7 ? 2 : m + 1; } const e = 11 - (s % 11); const c = e === 11 ? '0' : e === 10 ? 'K' : String(e); return c === dv; }
+function fmtRut(r) { r = cleanRut(r); if (r.length < 2) return r; const b = r.slice(0, -1).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return b + '-' + r.slice(-1); }
+
+// ---------- navegación ----------
+function show(n) { for (let i = 1; i <= 6; i++) $('s' + i).classList.toggle('hide', i !== n); const st = $('steps').children, map = [0, 0, 1, 2, 3, 3, 4]; for (let i = 0; i < 5; i++) st[i].className = i < map[n] ? 'on' : i === map[n] ? 'cur' : ''; window.scrollTo(0, 0); if (n === 3) sizeCanvas($('cW')); if (n === 5) sizeCanvas($('cS')); }
+
+// ---------- paso 1 ----------
+function cargo() { return $('cargo').value === 'Otro' ? $('cargoOtro').value.trim() : $('cargo').value; }
+function check1() { const r = $('rut').value; $('rutErr').style.display = r && !rutOk(r) ? 'block' : 'none'; $('b1').disabled = !($('nombre').value.trim().length > 4 && rutOk(r) && cargo() && $('empresa').value.trim() && $('relator').value.trim() && $('decl').checked); }
+['nombre', 'rut', 'cargoOtro', 'empresa', 'relator'].forEach(id => $(id).addEventListener('input', check1));
+['cargo', 'decl', 'lugar'].forEach(id => $(id).addEventListener('change', () => { $('cargoOtro').classList.toggle('hide', $('cargo').value !== 'Otro'); check1(); }));
+$('rut').addEventListener('blur', () => { if (rutOk($('rut').value)) $('rut').value = fmtRut($('rut').value); });
+$('b1').onclick = () => { buildQuiz(); show(2); };
+
+// ---------- paso 2 ----------
+function buildQuiz() {
+  S.answers = Array(QS.length).fill(null); S.order = QS.map(q => shuffle(q[1]));
+  $('quiz').innerHTML = QS.map((q, i) => `<div class="q"><p><b>${i + 1}.</b> ${q[0]}</p>` + S.order[i].map((o, j) => `<label class="opt" id="o${i}_${j}"><input type="radio" name="q${i}" value="${j}"> <span>${o}</span></label>`).join('') + '</div>').join('');
+  $('quiz').querySelectorAll('input').forEach(inp => inp.addEventListener('change', e => { const i = +e.target.name.slice(1), j = +e.target.value; S.answers[i] = S.order[i][j]; S.order[i].forEach((_, k) => $(`o${i}_${k}`).classList.toggle('sel', k === j)); $('b2').disabled = S.answers.some(a => a === null); }));
+  $('b2').disabled = true;
+}
+$('b2').onclick = async () => {
+  S.ok = []; for (let i = 0; i < QS.length; i++) S.ok.push((await sha(`PTS0046|${i}|${S.answers[i]}`)).slice(0, 16) === KEY[i]);
+  S.score = S.ok.filter(Boolean).length; S.attempts++;
+  const pass = S.score >= PTS.min;
+  $('scoreBox').className = 'score ' + (pass ? 'pass' : 'fail'); $('scoreN').textContent = `${S.score * 10} %`; $('scoreT').textContent = pass ? `Aprobado · ${S.score} de 10 correctas` : `Reprobado · ${S.score} de 10 correctas`;
+  $('wrongList').innerHTML = S.ok.map((v, i) => v ? '' : `<div class="wrong">✕ Pregunta ${i + 1}: ${QS[i][0]}</div>`).join('');
+  $('failBox').classList.toggle('hide', pass); $('signW').classList.toggle('hide', !pass);
+  show(3);
+};
+$('bRetry').onclick = () => { buildQuiz(); show(2); };
+
+// ---------- firmas ----------
+function sizeCanvas(c) { const r = c.getBoundingClientRect(), d = window.devicePixelRatio || 1; if (!r.width) return; c.width = r.width * d; c.height = r.height * d; const x = c.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0); x.fillStyle = '#fff'; x.fillRect(0, 0, r.width, r.height); x.lineWidth = 2.4; x.lineCap = 'round'; x.lineJoin = 'round'; x.strokeStyle = '#1F3B4D'; c.dataset.ink = '0'; c.dispatchEvent(new Event('ink')); }
+function pad(c) {
+  let draw = false, last = null;
+  const pos = e => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  c.addEventListener('pointerdown', e => { draw = true; last = pos(e); c.setPointerCapture(e.pointerId); e.preventDefault(); });
+  c.addEventListener('pointermove', e => { if (!draw) return; const p = pos(e), x = c.getContext('2d'); x.beginPath(); x.moveTo(last[0], last[1]); x.lineTo(p[0], p[1]); x.stroke(); c.dataset.ink = String(+c.dataset.ink + Math.hypot(p[0] - last[0], p[1] - last[1])); last = p; c.dispatchEvent(new Event('ink')); e.preventDefault(); });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => c.addEventListener(t, () => draw = false));
+}
+pad($('cW')); pad($('cS'));
+$('clrW').onclick = () => sizeCanvas($('cW')); $('clrS').onclick = () => sizeCanvas($('cS'));
+$('cW').addEventListener('ink', () => $('b3').disabled = +$('cW').dataset.ink < 80);
+$('b3').onclick = () => { S.tW = now(); S.sigW = $('cW').toDataURL('image/jpeg', 0.85); show(4); };
+$('b4').onclick = () => { fillSummary(); show(5); };
+
+// ---------- paso 5 ----------
+function fillSummary() {
+  const rows = [['Trabajador', $('nombre').value.trim()], ['RUT', fmtRut($('rut').value)], ['Cargo / Empresa', cargo() + ' / ' + $('empresa').value.trim()], ['Relator / Lugar', $('relator').value.trim() + ' / ' + $('lugar').value], ['Nota', `${S.score * 10} % (${S.score} de 10) · ${S.score >= PTS.min ? 'Aprobado' : 'Reprobado'}`], ['Intento', String(S.attempts)], ['Firma trabajador', S.tW]];
+  $('sum').innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${esc(r[1])}</td></tr>`).join('');
+}
+function esc(t) { return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
+function check5() { const r = $('supRut').value; $('supRutErr').style.display = r && !rutOk(r) ? 'block' : 'none'; const base = $('supNombre').value.trim().length > 4 && rutOk(r) && +$('cS').dataset.ink >= 80; $('bApr').disabled = !(base && $('supChk').checked); $('bRej').disabled = !base; }
+['supNombre', 'supRut'].forEach(id => $(id).addEventListener('input', check5)); $('supChk').addEventListener('change', check5); $('cS').addEventListener('ink', check5);
+$('supRut').addEventListener('blur', () => { if (rutOk($('supRut').value)) $('supRut').value = fmtRut($('supRut').value); });
+$('bApr').onclick = () => finish('APROBADO');
+$('bRej').onclick = () => { if (!$('supObs').value.trim()) { alert('Indique el motivo del rechazo en Observaciones.'); $('supObs').focus(); return; } finish('RECHAZADO'); };
+
+async function finish(dec) {
+  S.decision = dec; S.tS = now(); S.sigS = $('cS').toDataURL('image/jpeg', 0.85);
+  const d = data();
+  S.code = (await sha(JSON.stringify(d) + S.sigW.length + S.sigS.length)).slice(0, 12).toUpperCase().replace(/(.{4})(?=.)/g, '$1-');
+  S.pdf = await makePdf(d);
+  $('finBox').className = 'score ' + (dec === 'APROBADO' ? 'pass' : 'fail'); $('finN').textContent = dec; $('finT').textContent = `${d.nombre} · ${d.score * 10} %`; $('finCode').textContent = S.code;
+  show(6);
+}
+function data() { return { nombre: $('nombre').value.trim(), rut: fmtRut($('rut').value), cargo: cargo(), empresa: $('empresa').value.trim(), relator: $('relator').value.trim(), lugar: $('lugar').value, score: S.score, attempts: S.attempts, answers: S.answers.slice(), ok: S.ok.slice(), tW: S.tW, sup: $('supNombre').value.trim(), supRut: fmtRut($('supRut').value), obs: $('supObs').value.trim(), dec: S.decision, tS: S.tS }; }
+function fileName() { return `Evaluacion_PTS0047_${cleanRut($('rut').value)}_${S.tS.slice(0, 10)}.pdf`; }
+$('bDl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(S.pdf); a.download = fileName(); document.body.appendChild(a); a.click(); a.remove(); };
+$('bSh').onclick = async () => { const f = new File([S.pdf], fileName(), { type: 'application/pdf' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f], title: 'Evaluación PTS 0047' }); } catch (e) { } } else { alert('Este navegador no permite compartir archivos. Use "Descargar PDF" y envíelo por correo.'); } };
+$('bNew').onclick = () => { if (confirm('¿Borrar estos datos y comenzar una nueva evaluación?')) location.reload(); };
+window.addEventListener('beforeunload', e => { if (!$('s1').classList.contains('hide') || !$('s6').classList.contains('hide')) return; e.preventDefault(); e.returnValue = ''; });
+
+// ---------- PDF (generador propio, sin librerías externas) ----------
+const MC = document.createElement('canvas').getContext('2d');
+function tw(t, size, bold) { MC.font = `${bold ? 'bold ' : ''}${size}px Arial, Helvetica, sans-serif`; return MC.measureText(t).width; }
+function win(t) { const map = { '–': '-', '—': '-', '“': '"', '”': '"', '‘': "'", '’': "'", '✕': 'x', '•': '·', '…': '...' }; return [...t].map(c => map[c] || (c.charCodeAt(0) < 256 ? c : '?')).join(''); }
+function pstr(t) { return '(' + win(t).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)') + ')'; }
+function wrap(t, size, bold, maxW) { const words = win(t).split(' '), lines = []; let cur = ''; for (const w of words) { const nt = cur ? cur + ' ' + w : w; if (tw(nt, size, bold) > maxW && cur) { lines.push(cur); cur = w; } else cur = nt; } if (cur) lines.push(cur); return lines; }
+function rgb(h) { return [0, 2, 4].map(i => (parseInt(h.substr(i, 2), 16) / 255).toFixed(3)).join(' '); }
+function b64bin(u) { return atob(u.split(',')[1]); }
+function imgSize(u) { return new Promise(r => { const i = new Image(); i.onload = () => r([i.naturalWidth, i.naturalHeight]); i.src = u; }); }
+
+async function makePdf(d) {
+  const W = 595.28, H = 841.89, M = 42, CW = W - 2 * M;
+  const pages = []; let ops = [], y = H - M;
+  const newPage = () => { pages.push(ops); ops = []; y = H - M; header(); };
+  const need = h => { if (y - h < M + 30) newPage(); };
+  const text = (t, x, yy, size, bold, col) => ops.push(`BT /${bold ? 'F2' : 'F1'} ${size} Tf ${rgb(col || '1F3B4D')} rg ${x.toFixed(2)} ${yy.toFixed(2)} Td ${pstr(t)} Tj ET`);
+  const rect = (x, yy, w, h, col) => ops.push(`${rgb(col)} rg ${x.toFixed(2)} ${yy.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`);
+  const line = (x1, y1, x2, y2, col, wd) => ops.push(`${rgb(col)} RG ${wd || 0.6} w ${x1.toFixed(2)} ${y1.toFixed(2)} m ${x2.toFixed(2)} ${y2.toFixed(2)} l S`);
+  function header() {
+    text('STN', M, y - 18, 20, true, '2F86B8'); text('grupo saesa', M + 46, y - 17, 8, false, '6B7280');
+    text('REGISTRO DE DIFUSIÓN Y EVALUACIÓN', M + 140, y - 10, 10, true); text(PTS.code + ' · ' + 'Lavado de aislación SE 100/220 kV', M + 140, y - 23, 8, false, '6B7280');
+    line(M, y - 32, W - M, y - 32, '2F86B8', 1.6); y -= 48;
+  }
+  header();
+  const sec = (t, extra) => { need(28 + (extra || 0)); rect(M, y - 15, CW, 16, '1F3B4D'); text(t, M + 6, y - 10.5, 8.5, true, 'FFFFFF'); y -= 21; };
+  const kv = (pairs) => { for (const [k, v] of pairs) { const ls = wrap(v, 8.5, false, CW - 120); need(ls.length * 11 + 3); text(k, M + 4, y - 8.5, 8, true, '6B7280'); ls.forEach((l, i) => text(l, M + 120, y - 8.5 - i * 11, 8.5, false)); y -= ls.length * 11 + 3; line(M, y + 1, W - M, y + 1, 'E5E7EB'); } y -= 4; };
+
+  const pass = d.score >= PTS.min;
+  rect(M, y - 38, CW, 38, d.dec === 'APROBADO' ? 'EDF4EF' : 'F7ECEB');
+  text(d.dec === 'APROBADO' ? 'APROBADO Y VALIDADO POR EL SUPERVISOR' : 'RECHAZADO POR EL SUPERVISOR', M + 12, y - 16, 11.5, true, d.dec === 'APROBADO' ? '3F7A57' : 'A8322D');
+  text(`Nota: ${d.score * 10} % (${d.score} de 10 correctas) · ${pass ? 'Aprobado' : 'Reprobado'} · Intento ${d.attempts}`, M + 12, y - 30, 8.5, false);
+  y -= 46;
+  sec('1. DATOS DEL TRABAJADOR Y DE LA DIFUSIÓN');
+  kv([['Nombre', d.nombre], ['RUT', d.rut], ['Cargo / Empresa', d.cargo + ' / ' + d.empresa], ['Relator / Lugar', d.relator + ' / ' + d.lugar], ['Declaración', 'Declaro haber recibido y comprendido la difusión del PTS ' + PTS.code + ' y me comprometo a cumplirlo.']]);
+  sec('2. EVALUACIÓN DE ENTENDIMIENTO');
+  for (let i = 0; i < QS.length; i++) {
+    const ql = wrap(`${i + 1}. ${QS[i][0]}`, 8, true, CW - 70), al = wrap('Respuesta: ' + d.answers[i], 8, false, CW - 70);
+    const h = (ql.length + al.length) * 10 + 5; need(h);
+    ql.forEach((l, k) => text(l, M + 4, y - 8.5 - k * 10, 8, true)); al.forEach((l, k) => text(l, M + 14, y - 8.5 - (ql.length + k) * 10, 8, false, '4B5563'));
+    const okc = d.ok[i]; rect(W - M - 58, y - 13, 58, 12, okc ? 'EDF4EF' : 'F7ECEB'); text(okc ? 'Correcta' : 'Incorrecta', W - M - 52, y - 9.8, 7.5, true, okc ? '3F7A57' : 'A8322D');
+    y -= h; line(M, y + 2, W - M, y + 2, 'E5E7EB');
+  }
+  y -= 6;
+  sec('3. FIRMAS', 150);
+  const [w1, h1] = await imgSize(S.sigW), [w2, h2] = await imgSize(S.sigS);
+  const boxW = (CW - 12) / 2, boxH = 80; need(boxH + 60);
+  const sigs = [[S.sigW, w1, h1, 'TRABAJADOR', d.nombre, 'RUT ' + d.rut, 'Firmado: ' + d.tW, M], [S.sigS, w2, h2, 'SUPERVISOR ELÉCTRICO – ' + d.dec, d.sup, 'RUT ' + d.supRut, 'Firmado: ' + d.tS, M + boxW + 12]];
+  const imgOps = [];
+  sigs.forEach((s, k) => {
+    const x = s[7]; rect(x, y - boxH, boxW, boxH, 'F4F5F7');
+    const sc = Math.min((boxW - 12) / s[1], (boxH - 10) / s[2]), iw = s[1] * sc, ih = s[2] * sc;
+    imgOps.push(`q ${iw.toFixed(2)} 0 0 ${ih.toFixed(2)} ${(x + (boxW - iw) / 2).toFixed(2)} ${(y - boxH + (boxH - ih) / 2).toFixed(2)} cm /Im${k + 1} Do Q`);
+    line(x, y - boxH, x + boxW, y - boxH, '1F3B4D', 0.8);
+    text(s[3], x, y - boxH - 12, 8, true, k ? '2F86B8' : '1F3B4D'); text(s[4], x, y - boxH - 24, 9, true); text(s[5], x, y - boxH - 35, 8.5); text(s[6], x, y - boxH - 46, 8.5, false, '6B7280');
+  });
+  ops.push(...imgOps); y -= boxH + 58;
+  if (d.obs) kv([['Obs. Supervisor', d.obs]]);
+  if (d.dec === 'APROBADO') { const v = wrap('El Supervisor eléctrico declara haber verificado la identidad del trabajador, su participación en la difusión y que la evaluación fue respondida por él.', 8, false, CW); need(v.length * 10 + 4); v.forEach((l, i) => text(l, M, y - 8 - i * 10, 8, false, '4B5563')); y -= v.length * 10 + 8; }
+  pages.push(ops);
+  // pie con código y numeración
+  pages.forEach((p, i) => { p.push(`BT /F1 7.5 Tf ${rgb('6B7280')} rg ${M} 24 Td ${pstr('Código de verificación ' + S.code + ' · Generado ' + d.tS + ' · Registro generado en el dispositivo')} Tj ET`); p.push(`BT /F1 7.5 Tf ${rgb('6B7280')} rg ${(W - M - 40).toFixed(2)} 24 Td ${pstr(`Pág. ${i + 1} de ${pages.length}`)} Tj ET`); });
+
+  // ensamblar
+  const objs = []; const add = s => { objs.push(s); return objs.length; };
+  const catalog = add(null), pagesObj = add(null);
+  const f1 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
+  const f2 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');
+  const im = [[S.sigW, w1, h1], [S.sigS, w2, h2]].map(([u, w, h]) => { const bin = b64bin(u); return add({ dict: `<< /Type /XObject /Subtype /Image /Width ${w} /Height ${h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${bin.length} >>`, bin }); });
+  const kids = [];
+  pages.forEach((p, i) => {
+    const content = p.join('\n'); const c = add({ dict: `<< /Length ${content.length} >>`, bin: content });
+    const xo = i === pages.length - 1 ? `/XObject << /Im1 ${im[0]} 0 R /Im2 ${im[1]} 0 R >>` : '';
+    kids.push(add(`<< /Type /Page /Parent ${pagesObj} 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /F1 ${f1} 0 R /F2 ${f2} 0 R >> ${xo} >> /Contents ${c} 0 R >>`));
+  });
+  objs[catalog - 1] = `<< /Type /Catalog /Pages ${pagesObj} 0 R >>`;
+  objs[pagesObj - 1] = `<< /Type /Pages /Kids [${kids.map(k => k + ' 0 R').join(' ')}] /Count ${kids.length} >>`;
+  const info = add(`<< /Title ${pstr('Evaluación PTS 0047 - ' + d.nombre)} /Producer (STN Evaluacion PTS) /Subject ${pstr('Código ' + S.code)} >>`);
+  let out = '%PDF-1.4\n%\xE2\xE3\xCF\xD3\n'; const offs = [];
+  objs.forEach((o, i) => { offs.push(out.length); out += `${i + 1} 0 obj\n` + (typeof o === 'string' ? o : `${o.dict}\nstream\n${o.bin}\nendstream`) + '\nendobj\n'; });
+  const xref = out.length;
+  out += `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n` + offs.map(o => String(o).padStart(10, '0') + ' 00000 n \n').join('') + `trailer\n<< /Size ${objs.length + 1} /Root ${catalog} 0 R /Info ${info} 0 R >>\nstartxref\n${xref}\n%%EOF`;
+  const bytes = new Uint8Array(out.length); for (let i = 0; i < out.length; i++) bytes[i] = out.charCodeAt(i) & 255;
+  return new Blob([bytes], { type: 'application/pdf' });
+}
+show(1);
+</script>
+</body>
+</html>
